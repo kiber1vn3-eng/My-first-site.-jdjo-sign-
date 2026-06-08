@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mövenpick Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ЭКРАН 1 -->
+    <section id="home" class="screen active">
+
+        <div class="logo">
+            <h2>MÖVENPICK</h2>
+            <span>HOTELS & RESORTS</span>
+        </div>
+
+        <h1>Family Paradise in Pattaya</h1>
+
+        <p class="description">
+            Welcome to Na Jomtien Beach, home of the Mövenpick Siam Hotel.
+            Enjoy sea views, restaurants and premium services.
+        </p>
+
+        <img src="images/hotel.png" class="main-image" alt="Hotel">
+
+        <button class="main-btn" onclick="showScreen('services')">
+            Hotel services
+        </button>
+
+    </section>
+
+    <!-- ЭКРАН 2 -->
+    <section id="services" class="screen">
+
+        <div class="logo small">
+            <h2>MÖVENPICK</h2>
+        </div>
+
+        <h2 class="title">Our services</h2>
+
+        <div class="service-card">
+            <img src="images/spa.png" alt="">
+            <div>
+                <h3>SPA Relax</h3>
+                <p>Sauna and massage.</p>
+                <button onclick="selectService('SPA Relax')">Book now</button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="images/bbq.png" alt="">
+            <div>
+                <h3>BBQ Dinner</h3>
+                <p>Delicious seafood dinner.</p>
+                <button onclick="selectService('BBQ Dinner')">Book now</button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="images/transfer.png" alt="">
+            <div>
+                <h3>Airport Transfer</h3>
+                <p>Safe transfer service.</p>
+                <button onclick="selectService('Airport Transfer')">Book now</button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="images/kids.png" alt="">
+            <div>
+                <h3>Kids Club</h3>
+                <p>Fun gaming room.</p>
+                <button onclick="selectService('Kids Club')">Book now</button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ЭКРАН РЕГИСТРАЦИИ -->
+    <section id="registration" class="screen">
+
+        <h2>Registration</h2>
+
+        <div class="form">
+
+            <input type="text" id="name" placeholder="Имя">
+
+            <input type="text" id="surname" placeholder="Фамилия">
+
+            <input type="tel" id="phone" placeholder="Номер">
+
+            <input type="number" id="guests" placeholder="Количество гостей">
+
+            <button class="buy-btn" onclick="buyNow()">
+                Buy now
+            </button>
+<!-- ЭКРАН ОШИБКИ -->
+<section id="error" class="screen">
+
+    <div class="error-box">
+
+        <h2>Ошибка</h2>
+
+        <p>
+            Пожалуйста заполните все поля формы.
+        </p>
+
+        <button onclick="showScreen('registration')">
+            Вернуться
+        </button>
+
+    </div>
+
+</section>
+        </div>
+
+    </section>
+
+    <!-- ЭКРАН 3 -->
+    <section id="success" class="screen">
+
+        <div class="success-box">
+
+            <div class="checkmark">✓</div>
+
+            <h2>Thank you!</h2>
+
+            <p>
+                Your request has been sent.<br>
+                We will contact you shortly.
+            </p>
+
+            <button onclick="showScreen('home')">
+                Back to Home
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
